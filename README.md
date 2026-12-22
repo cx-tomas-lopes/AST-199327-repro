@@ -20,8 +20,10 @@ image locations.
 
 | Where | Before the fix | After the fix |
 |---|---|---|
-| Scan summary / `/api/results` | 2N | N × 2 locations |
-| Project Report | N | same as summary |
-| Analytics | N | same as summary |
+| Scan summary / `/api/results` | 2N | 2N |
+| Project Report | N | 2N |
+| Analytics | N | 2N |
+
+N = findings per image; each is counted once per location (2 here).
 
 Pass: steps 3, 4 and 5 show the same number. Fail: the summary is about double the report.
